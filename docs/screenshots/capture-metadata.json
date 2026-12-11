@@ -1,0 +1,177 @@
+[
+  {
+    "id": "home",
+    "url": "https://wallpapers.phototypelabs.com/",
+    "file": "home.jpg",
+    "width": 2890,
+    "height": 5616
+  },
+  {
+    "id": "series-1",
+    "url": "https://wallpapers.phototypelabs.com/series/series-1/",
+    "file": "series-1.jpg",
+    "width": 2890,
+    "height": 3920
+  },
+  {
+    "id": "series-1-horizontal",
+    "url": "https://wallpapers.phototypelabs.com/series/series-1/horizontal/",
+    "file": "series-1-horizontal.jpg",
+    "width": 2890,
+    "height": 8142
+  },
+  {
+    "id": "series-1-vertical",
+    "url": "https://wallpapers.phototypelabs.com/series/series-1/vertical/",
+    "file": "series-1-vertical.jpg",
+    "width": 2890,
+    "height": 7422
+  },
+  {
+    "id": "series-2",
+    "url": "https://wallpapers.phototypelabs.com/series/series-2/",
+    "file": "series-2.jpg",
+    "width": 2890,
+    "height": 3920
+  },
+  {
+    "id": "series-2-horizontal",
+    "url": "https://wallpapers.phototypelabs.com/series/series-2/horizontal/",
+    "file": "series-2-horizontal.jpg",
+    "width": 2890,
+    "height": 7288
+  },
+  {
+    "id": "series-2-vertical",
+    "url": "https://wallpapers.phototypelabs.com/series/series-2/vertical/",
+    "file": "series-2-vertical.jpg",
+    "width": 2890,
+    "height": 6626
+  },
+  {
+    "id": "series-3",
+    "url": "https://wallpapers.phototypelabs.com/series/series-3/",
+    "file": "series-3.jpg",
+    "width": 2890,
+    "height": 3920
+  },
+  {
+    "id": "series-3-horizontal",
+    "url": "https://wallpapers.phototypelabs.com/series/series-3/horizontal/",
+    "file": "series-3-horizontal.jpg",
+    "width": 2890,
+    "height": 6220
+  },
+  {
+    "id": "series-3-vertical",
+    "url": "https://wallpapers.phototypelabs.com/series/series-3/vertical/",
+    "file": "series-3-vertical.jpg",
+    "width": 2890,
+    "height": 4964
+  },
+  {
+    "id": "series-4",
+    "url": "https://wallpapers.phototypelabs.com/series/series-4/",
+    "file": "series-4.jpg",
+    "width": 2890,
+    "height": 3920
+  },
+  {
+    "id": "series-4-horizontal",
+    "url": "https://wallpapers.phototypelabs.com/series/series-4/horizontal/",
+    "file": "series-4-horizontal.jpg",
+    "width": 2890,
+    "height": 7251
+  },
+  {
+    "id": "series-4-vertical",
+    "url": "https://wallpapers.phototypelabs.com/series/series-4/vertical/",
+    "file": "series-4-vertical.jpg",
+    "width": 2890,
+    "height": 5624
+  },
+  {
+    "id": "series-5",
+    "url": "https://wallpapers.phototypelabs.com/series/series-5/",
+    "file": "series-5.jpg",
+    "width": 2890,
+    "height": 3920
+  },
+  {
+    "id": "series-5-horizontal",
+    "url": "https://wallpapers.phototypelabs.com/series/series-5/horizontal/",
+    "file": "series-5-horizontal.jpg",
+    "width": 2890,
+    "height": 5500
+  },
+  {
+    "id": "series-5-vertical",
+    "url": "https://wallpapers.phototypelabs.com/series/series-5/vertical/",
+    "file": "series-5-vertical.jpg",
+    "width": 2890,
+    "height": 4760
+  },
+  {
+    "id": "desktop-wallpapers",
+    "url": "https://wallpapers.phototypelabs.com/desktop-wallpapers/",
+    "file": "desktop-wallpapers.jpg",
+    "width": 2890,
+    "height": 19217
+  },
+  {
+    "id": "phone-wallpapers",
+    "url": "https://wallpapers.phototypelabs.com/phone-wallpapers/",
+    "file": "phone-wallpapers.jpg",
+    "width": 2890,
+    "height": 14350
+  },
+  {
+    "id": "gradient-wallpapers",
+    "url": "https://wallpapers.phototypelabs.com/gradient-wallpapers/",
+    "file": "gradient-wallpapers.jpg",
+    "width": 2890,
+    "height": 15616
+  },
+  {
+    "id": "dark-wallpapers",
+    "url": "https://wallpapers.phototypelabs.com/dark-wallpapers/",
+    "file": "dark-wallpapers.jpg",
+    "width": 2890,
+    "height": 6042
+  },
+  {
+    "id": "black-wallpapers",
+    "url": "https://wallpapers.phototypelabs.com/black-wallpapers/",
+    "file": "black-wallpapers.jpg",
+    "width": 2890,
+    "height": 6042
+  },
+  {
+    "id": "red-wallpapers",
+    "url": "https://wallpapers.phototypelabs.com/red-wallpapers/",
+    "file": "red-wallpapers.jpg",
+    "width": 2890,
+    "height": 5014
+  },
+  {
+    "id": "colorful-wallpapers",
+    "url": "https://wallpapers.phototypelabs.com/colorful-wallpapers/",
+    "file": "colorful-wallpapers.jpg",
+    "width": 2890,
+    "height": 8344
+  },
+  {
+    "id": "neon-wallpapers",
+    "url": "https://wallpapers.phototypelabs.com/neon-wallpapers/",
+    "file": "neon-wallpapers.jpg",
+    "width": 2890,
+    "height": 4500
+  },
+  {
+    "id": "about",
+    "url": "https://wallpapers.phototypelabs.com/about/",
+    "file": "about.jpg",
+    "width": 2890,
+    "height": 4324
+  }
+]

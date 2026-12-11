@@ -10,6 +10,8 @@
 
 [Open the full-size screenshot](docs/screenshots/home.jpg)
 
+[Browse all 25 page screenshots](docs/screenshots/README.md) — series overviews, horizontal and vertical galleries, desktop and phone listings, color and style collections, and About & Downloads. Each series folder also includes its matching screenshot.
+
 | Series | Horizontal | Vertical | Designs |
 | --- | --- | --- | ---: |
 | [series-1](series/series-1/) | [Horizontal](series/series-1/horizontal/) | [Vertical](series/series-1/vertical/) | 33 |
