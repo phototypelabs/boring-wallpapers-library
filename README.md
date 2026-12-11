@@ -16,10 +16,14 @@
 
 Files keep the website's permanent names, numbers, series, and download quality. Download the repository as a ZIP to get the complete collection.
 
-Use these wallpapers however you like, for personal or commercial projects. You can copy, modify, and redistribute them. No permission or attribution is required.
+Use the wallpapers for personal or commercial projects, including copying and modification. No permission or attribution is required.
 
 A link back to [Boring Wallpapers](https://boring-wallpapers-phototype.web.app) is appreciated, but never required.
 
-Artwork is dedicated to the public domain under [CC0](LICENSE-ARTWORK).
+## License
+
+New artwork is released under the [Boring Wallpapers License 1.0](LICENSE-ARTWORK). Artwork covered by that custom license may not be compiled into a competing wallpaper library or download service. Individual project use, private backups, and personal collections are allowed.
+
+**Earlier CC0 releases:** Boring Wallpaper 01 through 106, in both orientations, remain under CC0 1.0 Universal. The competing-library restriction does not apply to those designs. This export contains 106 earlier CC0 designs. The full license includes its scope and preserved earlier permissions. It also contains the original CC0 terms. This custom license is not an OSI-approved open-source license. Code in the website repository remains under MIT.
 
 Maintainers: regenerate this library from the website project with `npm run export:library`, then commit and push this repository. Exports contain the website download JPEGs; original imports stay in the website project's local source folder.
