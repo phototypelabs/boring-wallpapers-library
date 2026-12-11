@@ -4,7 +4,11 @@
 
 106 wallpaper designs in 5 series, with horizontal and vertical JPEG downloads.
 
-[Browse the website](https://boring-wallpapers-phototype.web.app)
+[Browse the website](https://wallpapers.phototypelabs.com)
+
+[![Full-page screenshot of Boring Wallpapers, showing the featured desktop and phone wallpapers, collections, and all five series](docs/screenshots/home.jpg)](docs/screenshots/home.jpg)
+
+[Open the full-size screenshot](docs/screenshots/home.jpg)
 
 | Series | Horizontal | Vertical | Designs |
 | --- | --- | --- | ---: |
@@ -18,7 +22,7 @@ Files keep the website's permanent names, numbers, series, and download quality.
 
 Use the wallpapers for personal or commercial projects, including copying and modification. No permission or attribution is required.
 
-A link back to [Boring Wallpapers](https://boring-wallpapers-phototype.web.app) is appreciated, but never required.
+A link back to [Boring Wallpapers](https://wallpapers.phototypelabs.com) is appreciated, but never required.
 
 ## License
 
