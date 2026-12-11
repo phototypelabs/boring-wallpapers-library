@@ -4,7 +4,7 @@
 
 106 wallpaper designs in 5 series, with horizontal and vertical JPEG downloads.
 
-[Browse the website](https://boring-wallpapers-phototype.web.app) · [Website source](https://github.com/phototypelabs/boring-wallpapers)
+[Browse the website](https://boring-wallpapers-phototype.web.app)
 
 | Series | Horizontal | Vertical | Designs |
 | --- | --- | --- | ---: |
@@ -22,8 +22,8 @@ A link back to [Boring Wallpapers](https://boring-wallpapers-phototype.web.app) 
 
 ## License
 
-New artwork is released under the [Boring Wallpapers License 1.0](LICENSE-ARTWORK). Artwork covered by that custom license may not be compiled into a competing wallpaper library or download service. Individual project use, private backups, and personal collections are allowed.
+New artwork is released under the [Boring License](LICENSE-ARTWORK). Artwork covered by that custom license may not be compiled into a competing wallpaper library or download service. Individual project use, private backups, and personal collections are allowed.
 
-**Earlier CC0 releases:** Boring Wallpaper 01 through 106, in both orientations, remain under CC0 1.0 Universal. The competing-library restriction does not apply to those designs. This export contains 106 earlier CC0 designs. The full license includes its scope and preserved earlier permissions. It also contains the original CC0 terms. This custom license is not an OSI-approved open-source license. Code in the website repository remains under MIT.
+**Earlier CC0 releases:** Boring Wallpaper 01 through 106, in both orientations, remain under CC0 1.0 Universal. The competing-library restriction does not apply to those designs. This export contains 106 earlier CC0 designs. The full license includes its scope and preserved earlier permissions. It also contains the original CC0 terms.
 
 Maintainers: regenerate this library from the website project with `npm run export:library`, then commit and push this repository. Exports contain the website download JPEGs; original imports stay in the website project's local source folder.
