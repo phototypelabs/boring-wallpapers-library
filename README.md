@@ -1,16 +1,16 @@
+For the best viewing experience, [open this page on the official website](https://wallpapers.phototypelabs.com).
+
 # Boring Wallpapers Library
 
 <!-- boring-wallpapers-library: managed export -->
 
 106 wallpaper designs in 5 series, with horizontal and vertical JPEG downloads.
 
-[Browse the website](https://wallpapers.phototypelabs.com)
+[![Boring Wallpapers homepage](wallpapers/home.jpg)](wallpapers/home.jpg)
 
-[![Full-page screenshot of Boring Wallpapers, showing the featured desktop and phone wallpapers, collections, and all five series](docs/screenshots/home.jpg)](docs/screenshots/home.jpg)
+[Open the full-size page preview](wallpapers/home.jpg)
 
-[Open the full-size screenshot](docs/screenshots/home.jpg)
-
-[Browse all 25 page screenshots](docs/screenshots/README.md) — series overviews, horizontal and vertical galleries, desktop and phone listings, color and style collections, and About & Downloads. Each series folder also includes its matching screenshot.
+[Browse horizontal and vertical previews](wallpapers/) · [More page previews](wallpapers/page-previews.md)
 
 | Series | Horizontal | Vertical | Designs |
 | --- | --- | --- | ---: |
@@ -31,5 +31,3 @@ A link back to [Boring Wallpapers](https://wallpapers.phototypelabs.com) is appr
 New artwork is released under the [Boring License](LICENSE-ARTWORK). Artwork covered by that custom license may not be compiled into a competing wallpaper library or download service. Individual project use, private backups, and personal collections are allowed.
 
 **Earlier CC0 releases:** Boring Wallpaper 01 through 106, in both orientations, remain under CC0 1.0 Universal. The competing-library restriction does not apply to those designs. This export contains 106 earlier CC0 designs. The full license includes its scope and preserved earlier permissions. It also contains the original CC0 terms.
-
-Maintainers: regenerate this library from the website project with `npm run export:library`, then commit and push this repository. Exports contain the website download JPEGs; original imports stay in the website project's local source folder.

@@ -1,13 +1,21 @@
+For the best viewing experience, [open this page on the official website](https://wallpapers.phototypelabs.com/series/series-4/).
+
 # Series 4
 
 <!-- boring-wallpapers-library: managed screenshots -->
 
 21 wallpaper designs with horizontal and vertical JPEG downloads.
 
-[Browse the live series](https://wallpapers.phototypelabs.com/series/series-4/) · [Horizontal downloads](horizontal/) · [Vertical downloads](vertical/)
+[Horizontal wallpapers](horizontal/) · [Vertical wallpapers](vertical/) · [All series](../)
 
-[![Full-page screenshot of Series 4 overview](../../docs/screenshots/series-4.jpg)](../../docs/screenshots/series-4.jpg)
+### Horizontal
 
-[Open the full-size screenshot](../../docs/screenshots/series-4.jpg)
+[View on the official website](https://wallpapers.phototypelabs.com/series/series-4/horizontal/) · [Browse and download horizontal wallpapers](horizontal/)
 
-[All series](../) · [All website screenshots](../../docs/screenshots/README.md)
+[![Series 4 horizontal preview](../../wallpapers/series-4-horizontal.jpg)](horizontal/)
+
+### Vertical
+
+[View on the official website](https://wallpapers.phototypelabs.com/series/series-4/vertical/) · [Browse and download vertical wallpapers](vertical/)
+
+[![Series 4 vertical preview](../../wallpapers/series-4-vertical.jpg)](vertical/)

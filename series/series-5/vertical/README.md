@@ -1,13 +1,75 @@
+For the best viewing experience, [open this page on the official website](https://wallpapers.phototypelabs.com/series/series-5/vertical/).
+
 # Series 5 Vertical
 
 <!-- boring-wallpapers-library: managed screenshots -->
 
-11 full-resolution vertical JPEG downloads.
+11 wallpapers. Select a preview to open its full-size JPEG.
 
-[Browse the live gallery](https://wallpapers.phototypelabs.com/series/series-5/vertical/) · [Series overview](../) · [Horizontal downloads](../horizontal/)
+[Series overview](../) · [Horizontal wallpapers](../horizontal/) · [All series](../../)
 
-[![Full-page screenshot of Series 5 vertical gallery](../../../docs/screenshots/series-5-vertical.jpg)](../../../docs/screenshots/series-5-vertical.jpg)
+## Boring Wallpaper 96
 
-[Open the full-size screenshot](../../../docs/screenshots/series-5-vertical.jpg)
+<a href="Boring%20Wallpaper%2096.jpg"><img src="../../../wallpapers/previews/series-5/vertical/Boring%20Wallpaper%2096.webp" alt="Boring Wallpaper 96 vertical wallpaper" width="320"></a>
 
-[All website screenshots](../../../docs/screenshots/README.md)
+[View on the official website](https://wallpapers.phototypelabs.com/series/series-5/wallpapers/boring-wallpaper-96.html#vertical) · [Download full-size JPEG](Boring%20Wallpaper%2096.jpg)
+
+## Boring Wallpaper 97
+
+<a href="Boring%20Wallpaper%2097.jpg"><img src="../../../wallpapers/previews/series-5/vertical/Boring%20Wallpaper%2097.webp" alt="Boring Wallpaper 97 vertical wallpaper" width="320"></a>
+
+[View on the official website](https://wallpapers.phototypelabs.com/series/series-5/wallpapers/boring-wallpaper-97.html#vertical) · [Download full-size JPEG](Boring%20Wallpaper%2097.jpg)
+
+## Boring Wallpaper 98
+
+<a href="Boring%20Wallpaper%2098.jpg"><img src="../../../wallpapers/previews/series-5/vertical/Boring%20Wallpaper%2098.webp" alt="Boring Wallpaper 98 vertical wallpaper" width="320"></a>
+
+[View on the official website](https://wallpapers.phototypelabs.com/series/series-5/wallpapers/boring-wallpaper-98.html#vertical) · [Download full-size JPEG](Boring%20Wallpaper%2098.jpg)
+
+## Boring Wallpaper 99
+
+<a href="Boring%20Wallpaper%2099.jpg"><img src="../../../wallpapers/previews/series-5/vertical/Boring%20Wallpaper%2099.webp" alt="Boring Wallpaper 99 vertical wallpaper" width="320"></a>
+
+[View on the official website](https://wallpapers.phototypelabs.com/series/series-5/wallpapers/boring-wallpaper-99.html#vertical) · [Download full-size JPEG](Boring%20Wallpaper%2099.jpg)
+
+## Boring Wallpaper 100
+
+<a href="Boring%20Wallpaper%20100.jpg"><img src="../../../wallpapers/previews/series-5/vertical/Boring%20Wallpaper%20100.webp" alt="Boring Wallpaper 100 vertical wallpaper" width="320"></a>
+
+[View on the official website](https://wallpapers.phototypelabs.com/series/series-5/wallpapers/boring-wallpaper-100.html#vertical) · [Download full-size JPEG](Boring%20Wallpaper%20100.jpg)
+
+## Boring Wallpaper 101
+
+<a href="Boring%20Wallpaper%20101.jpg"><img src="../../../wallpapers/previews/series-5/vertical/Boring%20Wallpaper%20101.webp" alt="Boring Wallpaper 101 vertical wallpaper" width="320"></a>
+
+[View on the official website](https://wallpapers.phototypelabs.com/series/series-5/wallpapers/boring-wallpaper-101.html#vertical) · [Download full-size JPEG](Boring%20Wallpaper%20101.jpg)
+
+## Boring Wallpaper 102
+
+<a href="Boring%20Wallpaper%20102.jpg"><img src="../../../wallpapers/previews/series-5/vertical/Boring%20Wallpaper%20102.webp" alt="Boring Wallpaper 102 vertical wallpaper" width="320"></a>
+
+[View on the official website](https://wallpapers.phototypelabs.com/series/series-5/wallpapers/boring-wallpaper-102.html#vertical) · [Download full-size JPEG](Boring%20Wallpaper%20102.jpg)
+
+## Boring Wallpaper 103
+
+<a href="Boring%20Wallpaper%20103.jpg"><img src="../../../wallpapers/previews/series-5/vertical/Boring%20Wallpaper%20103.webp" alt="Boring Wallpaper 103 vertical wallpaper" width="320"></a>
+
+[View on the official website](https://wallpapers.phototypelabs.com/series/series-5/wallpapers/boring-wallpaper-103.html#vertical) · [Download full-size JPEG](Boring%20Wallpaper%20103.jpg)
+
+## Boring Wallpaper 104
+
+<a href="Boring%20Wallpaper%20104.jpg"><img src="../../../wallpapers/previews/series-5/vertical/Boring%20Wallpaper%20104.webp" alt="Boring Wallpaper 104 vertical wallpaper" width="320"></a>
+
+[View on the official website](https://wallpapers.phototypelabs.com/series/series-5/wallpapers/boring-wallpaper-104.html#vertical) · [Download full-size JPEG](Boring%20Wallpaper%20104.jpg)
+
+## Boring Wallpaper 105
+
+<a href="Boring%20Wallpaper%20105.jpg"><img src="../../../wallpapers/previews/series-5/vertical/Boring%20Wallpaper%20105.webp" alt="Boring Wallpaper 105 vertical wallpaper" width="320"></a>
+
+[View on the official website](https://wallpapers.phototypelabs.com/series/series-5/wallpapers/boring-wallpaper-105.html#vertical) · [Download full-size JPEG](Boring%20Wallpaper%20105.jpg)
+
+## Boring Wallpaper 106
+
+<a href="Boring%20Wallpaper%20106.jpg"><img src="../../../wallpapers/previews/series-5/vertical/Boring%20Wallpaper%20106.webp" alt="Boring Wallpaper 106 vertical wallpaper" width="320"></a>
+
+[View on the official website](https://wallpapers.phototypelabs.com/series/series-5/wallpapers/boring-wallpaper-106.html#vertical) · [Download full-size JPEG](Boring%20Wallpaper%20106.jpg)
